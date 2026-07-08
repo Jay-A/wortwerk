@@ -2,6 +2,12 @@
 
 This project is built with React, TypeScript, and Vite.
 
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-222222?logo=github)
+
+
 Wortwerk is a German vocabulary learning application built on top of this stack. 
 It uses React components, TypeScript types, and Vite tooling to provide a fast development experience with hot module replacement (HMR).
 It then uses GitHub Workflows to test (eventually), build, and deploy to gh-pages:
