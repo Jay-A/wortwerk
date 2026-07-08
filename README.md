@@ -2,7 +2,11 @@
 
 This project is built with React, TypeScript, and Vite.
 
-Wortwerk is a German vocabulary learning application built on top of this stack. It uses React components, TypeScript types, and Vite tooling to provide a fast development experience with hot module replacement (HMR).
+Wortwerk is a German vocabulary learning application built on top of this stack. 
+It uses React components, TypeScript types, and Vite tooling to provide a fast development experience with hot module replacement (HMR).
+It then uses GitHub Workflows to test (eventually), build, and deploy to gh-pages:
+
+**Live application:** https://jay-a.github.io/wortwerk/
 
 ## Wortwerk
 
