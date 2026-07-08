@@ -150,6 +150,17 @@ function App() {
       <p>
         Enter: flip · Space: next
       </p>
+      <footer>
+        <p>
+          <a
+            href="https://github.com/jay-a/wortwerk"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View source on GitHub
+          </a>
+        </p>
+      </footer>
     </main>
   );
 }
