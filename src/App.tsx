@@ -100,6 +100,7 @@ function App() {
 
   return (
     <main>
+
       <h1>Wortwerk</h1>
 
       <div className="mode-buttons">
@@ -140,12 +141,20 @@ function App() {
         />
       )}
 
-      <button
-        className="next-button"
-        onClick={handleNextWord}
-      >
-        Next Word
-      </button>
+      <div className="next-section">
+        <img
+          className="dog-photo"
+          src={`${import.meta.env.BASE_URL}korra.png`}
+          alt="Korra, the Wortwerk mascot"
+        />
+
+        <button
+          className="next-button"
+          onClick={handleNextWord}
+        >
+          Next Word
+        </button>
+      </div>
 
       <p>
         Enter: flip · Space: next
