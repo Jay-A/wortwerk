@@ -1,0 +1,45 @@
+.flash-card {
+  width: 360px;
+  min-height: 240px;
+  margin: 2rem auto;
+  padding: 2rem;
+
+  border-radius: 16px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  user-select: none;
+  text-align: center;
+
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.flash-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+.flash-card h2 {
+  font-size: 2.4rem;
+  margin: 0 0 1rem;
+  color: #1f2937;
+}
+
+.flash-card p {
+  font-size: 1.2rem;
+  margin: 0.4rem;
+  color: #4b5563;
+}
+
+.flash-card small {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
