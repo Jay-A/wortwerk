@@ -2,7 +2,7 @@ import Papa from "papaparse";
 import type { Word } from "../types/Word";
 
 export async function loadWords(): Promise<Word[]> {
-  const response = await fetch("/words.csv");
+  const response = await fetch(`${import.meta.env.BASE_URL}words.csv`);
   const csvText = await response.text();
 
   const result = Papa.parse(csvText, {
