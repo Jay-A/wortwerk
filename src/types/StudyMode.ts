@@ -1,3 +1,4 @@
 export type StudyMode =
   | "flashcards"
-  | "substantiv-test";
+  | "substantiv-test"
+  | "verben-test";

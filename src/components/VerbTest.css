@@ -1,0 +1,186 @@
+.verb-test {
+  width: min(90vw, 600px);
+  min-height: 350px;
+  margin: 2rem auto;
+  padding: 2rem;
+
+  border-radius: 16px;
+  border: 1px solid #7c7877;
+  background: rgb(238, 225, 217);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.verb-test h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+
+.verb-test h3 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+
+.verb-test p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  max-width: 500px;
+  color: #1f2937;
+}
+
+
+/* General button styling */
+
+.verb-test button {
+  min-width: 110px;
+  padding: 0.9rem 1.5rem;
+
+  font-size: 1.2rem;
+  font-weight: 600;
+
+  border-radius: 10px;
+  border: 2px solid transparent;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    filter 0.15s ease,
+    border-color 0.15s ease;
+}
+
+
+.verb-test button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+  filter: brightness(1.08);
+  border-color: #111827;
+}
+
+
+.verb-test .selected {
+  transform: translateY(-2px) scale(1.03);
+  border-color: #111827;
+  box-shadow:
+    0 0 0 4px rgba(17, 24, 39, 0.25),
+    0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+
+/* Haben / Sein */
+
+.aux-buttons {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+
+.aux-buttons button {
+  background: #cad6f0;
+  border-color: #3b4352;
+  color: #1f2937;
+}
+
+
+/* Selected button */
+
+.verb-test .selected {
+  border-color: #111827;
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.25);
+}
+
+
+/* Morphology options */
+
+.morphology-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+
+  width: min(90%, 500px);
+  margin-top: 1.5rem;
+}
+
+
+.morphology-options button {
+  width: 100%;
+
+  padding: 1rem 1.2rem;
+
+  font-size: 1rem;
+  font-weight: 500;
+
+  text-align: left;
+
+  background: #cad6f0;
+  border: 2px solid #3b4352;
+
+  border-radius: 10px;
+
+  color: #1f2937;
+}
+
+
+/* Definitions */
+
+.verb-test .definition-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+
+  width: min(90%, 500px);
+  margin-top: 1.5rem;
+}
+
+
+.verb-test .definition-buttons button {
+  width: 100%;
+
+  padding: 1rem 1.2rem;
+
+  font-size: 1rem;
+  font-weight: 500;
+
+  text-align: left;
+
+  background: #cad6f0;
+  border: 2px solid #3b4352;
+  border-radius: 10px;
+
+  color: #1f2937;
+}
+
+
+/* Result */
+
+.verb-test .result {
+  margin-top: 1.5rem;
+}
+
+
+.verb-test .result p:first-child {
+  font-size: 2rem;
+}
+
+
+.verb-test .result button {
+  margin-top: 1rem;
+  background: #cad6f0;
+  border-color: #3b4352;
+}

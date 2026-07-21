@@ -54,13 +54,25 @@
   transition:
     transform 0.15s ease,
     box-shadow 0.15s ease,
-    filter 0.15s ease;
+    filter 0.15s ease,
+    border-color 0.15s ease;
 }
+
 
 .noun-test button:hover {
   transform: translateY(-3px);
-  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
-  filter: brightness(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+  filter: brightness(1.08);
+  border-color: #111827;
+}
+
+
+.noun-test .selected {
+  transform: translateY(-2px) scale(1.03);
+  border-color: #111827;
+  box-shadow:
+    0 0 0 4px rgba(17, 24, 39, 0.25),
+    0 8px 18px rgba(0, 0, 0, 0.18);
 }
 
 

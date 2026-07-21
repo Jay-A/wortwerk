@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
 import { loadWords } from "./utils/csvLoader";
 import type { Word } from "./types/Word";
-import FlashCard from "./components/FlashCard";
 import type { StudyMode } from "./types/StudyMode";
+import FlashCard from "./components/FlashCard";
 import NounTest from "./components/NounTest";
+import VerbTest from "./components/VerbTest";
 import "./App.css";
 
 function pickRandomWord(wordList: Word[]) {
@@ -14,6 +15,7 @@ function pickRandomWord(wordList: Word[]) {
 function App() {
   const [words, setWords] = useState<Word[]>([]);
   const [nounWords, setNounWords] = useState<Word[]>([]);
+  const [verbWords, setVerbWords] = useState<Word[]>([]);
   const [currentWord, setCurrentWord] = useState<Word | null>(null);
   const [cardNumber, setCardNumber] = useState(0);
   const [showBack, setShowBack] = useState(false);
@@ -29,8 +31,13 @@ function App() {
         (word) => word.wortart === "Substantiv"
       );
 
+      const verbs = usableWords.filter(
+        (word) => word.wortart === "Verb"
+      );
+
       setWords(usableWords);
       setNounWords(nouns);
+      setVerbWords(verbs);
 
       setCurrentWord(pickRandomWord(usableWords));
       setCardNumber(1);
@@ -42,7 +49,9 @@ function App() {
     const wordPool =
       mode === "substantiv-test"
         ? nounWords
-        : words;
+        : mode === "verben-test"
+          ? verbWords
+          : words;
 
     if (wordPool.length === 0) return;
 
@@ -62,7 +71,9 @@ function App() {
     const wordPool =
       newMode === "substantiv-test"
         ? nounWords
-        : words;
+        : newMode === "verben-test"
+          ? verbWords
+          : words;
 
     if (wordPool.length > 0) {
       setCurrentWord(pickRandomWord(wordPool));
@@ -115,7 +126,14 @@ function App() {
           className={mode === "substantiv-test" ? "active-mode" : ""}
           onClick={() => changeMode("substantiv-test")}
         >
-          Substantiv Test
+          Substantiv-Test
+        </button>
+
+        <button
+          className={mode === "verben-test" ? "active-mode" : ""}
+          onClick={() => changeMode("verben-test")}
+        >
+          Verben-Test
         </button>
       </div>
 
@@ -137,6 +155,15 @@ function App() {
           key={cardNumber}
           word={currentWord}
           words={nounWords}
+          onComplete={handleNextWord}
+        />
+      )}
+
+      {mode === "verben-test" && currentWord && (
+        <VerbTest
+          key={cardNumber}
+          word={currentWord}
+          words={verbWords}
           onComplete={handleNextWord}
         />
       )}
